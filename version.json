@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "download_url": "https://raw.githubusercontent.com/hassankazmi67/isp-billing-updates/main/ISP-Billing-Setup-1.3.1.exe",
-  "sha256": "5a9d936e8fd1b82c9604e4d85860c340ec5f3a1b521572a699a2b14c3cd0c1b3",
-  "notes": "v1.3.1: NexFlok online account login and portal activation (no license key needed), plus v1.3.0 security fixes."
+  "version": "1.3.2",
+  "download_url": "https://raw.githubusercontent.com/hassankazmi67/isp-billing-updates/main/ISP-Billing-Setup-1.3.2.exe",
+  "sha256": "b0529d70c8fb2d0eda9fd7b4578a50bad6c2f313ea46024f977c559830435a2e",
+  "notes": "v1.3.2: NexFlok login on Trial Ended screen, portal activation, no key needed."
 }
