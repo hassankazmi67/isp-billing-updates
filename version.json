@@ -1,6 +1,10 @@
 {
-  "version": "1.3.3",
-  "download_url": "https://raw.githubusercontent.com/hassankazmi67/isp-billing-updates/main/ISP-Billing-Setup-1.3.3.exe",
-  "sha256": "58076e01089421d19d44397ba0725a93de2b8cb02680d9ac692913772f7f38e0",
-  "notes": "v1.3.3: small delta updates from now on, only changed part downloads."
+  "version": "1.3.4",
+  "download_url": "https://raw.githubusercontent.com/hassankazmi67/isp-billing-updates/main/ISP-Billing-Setup-1.3.4.exe",
+  "sha256": "ff23bcf8ca14c8964fa8e80675df5ac952e8482bc3f222cc28ac4485913ffa31",
+  "asar_url": "https://raw.githubusercontent.com/hassankazmi67/isp-billing-updates/main/app-1.3.4.asar",
+  "asar_sha256": "5fe11e4b5de7505897972c35a16d06072375be59fbe6c4ff9f9df871da9b164a",
+  "asar_size": 627544,
+  "electron_version": "33.4.11",
+  "notes": "v1.3.4: clean dashboard, professional clients, complaints search, company logo."
 }
