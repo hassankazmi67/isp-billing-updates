@@ -1,0 +1,23 @@
+name: Publish Android APK
+on: [workflow_dispatch]
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release android-v1.1.3
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls -lh ISP-Billing-v1.1.3.apk
+          sha256sum ISP-Billing-v1.1.3.apk
+          gh release create android-v1.1.3 ISP-Billing-v1.1.3.apk --title "ISP Billing Android v1.1.3" --notes "ISP Billing mobile v1.1.3 APK - PDF export matches preview, Owner label removed" || gh release upload android-v1.1.3 ISP-Billing-v1.1.3.apk --clobber
+      - name: Clean up publish files
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          git rm -q ISP-Billing-v1.1.3.apk .github/workflows/publish-android.yml
+          git commit -q -m "Android v1.1.3 published as release android-v1.1.3"
+          git push
